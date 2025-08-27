@@ -1,0 +1,23 @@
+# Core dependencies
+langchain
+langchain-openai
+langgraph
+openai
+
+# Data handling
+pydantic
+typing-extensions
+
+# Web framework
+streamlit
+fastapi
+uvicorn
+
+# Utilities
+python-dotenv
+requests
+
+# Optional: For advanced features
+docker
+pytest
+black
